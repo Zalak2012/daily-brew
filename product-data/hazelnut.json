@@ -1,0 +1,98 @@
+{
+  "id": "hazelnut",
+  "slug": "hazelnut",
+  "shortName": "Hazelnut",
+  "variantLabel": "HAZELNUT",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "image": "/images/hazelnut-cold-brew.jpg",
+  "imageAlt": "Daily Brew Hazelnut Cold Brew served chilled over ice",
+  "imagePosition": "center 50%",
+  "packSize": "200 ml × 6 pack",
+  "tagline": "Velvety 16-hour Arabica cold brew infused with toasted hazelnut aroma—rich, nutty, and unsweetened.",
+  "badge": "Fan Favorite",
+  "price": 570,
+  "mrp": 630,
+  "currency": "₹",
+  "caffeinePerBottle": "150 mg per 200 ml",
+  "roastProfile": "Medium Roast • Arabica + Roasted Hazelnut Essence",
+  "accentColor": "#9a5b25",
+  "bottleLabelColor": "#6f3d16",
+  "benefits": [
+    {
+      "title": "Toasted Nutty Aroma, Zero Sugar",
+      "description": "Enjoy café-style hazelnut notes without syrups, artificial sweeteners, or empty calories."
+    },
+    {
+      "title": "Smooth All-Day Focus",
+      "description": "Delivers ~150 mg of natural caffeine per 200 ml bottle with low acidity for steady energy without harsh bitterness."
+    },
+    {
+      "title": "Versatile Iced Latte Base",
+      "description": "Tastes crisp black over ice and pairs effortlessly with almond, oat, or dairy milk for a nutty iced coffee."
+    }
+  ],
+  "ingredients": [
+    "Double-filtered RO water",
+    "100% roasted Arabica coffee beans",
+    "Natural hazelnut flavouring"
+  ],
+  "dietaryTags": ["Zero Added Sugar", "100% Vegan", "Dairy-Free", "Nut-Free Flavouring"],
+  "servingInstructions": [
+    "Chill bottles at 2–6°C for best aroma and crispness.",
+    "Give the bottle a gentle swirl before opening.",
+    "Serve over ice cubes straight from the bottle—no water dilution needed.",
+    "Add 60–80 ml chilled oat or almond milk to highlight the roasted hazelnut finish."
+  ],
+  "storageNote": "Keep refrigerated at 2–6°C. Once opened, finish within 7 days.",
+  "faqs": [
+    {
+      "question": "Is Daily Brew Hazelnut Cold Brew sweetened?",
+      "answer": "No, it contains zero added sugar and no artificial sweeteners. The natural hazelnut flavouring adds toasted aroma without sweetness."
+    },
+    {
+      "question": "Is it safe for people with tree-nut allergies?",
+      "answer": "We use a nut-free natural flavouring extract, and the beverage is dairy-free and vegan. However, bottles are packed in a facility handling natural flavourings, so contact support@dailybrew.in for severe allergies."
+    },
+    {
+      "question": "How much caffeine does the Hazelnut pack have?",
+      "answer": "Each 200 ml bottle contains roughly 150 mg of natural caffeine, matching our Classic Cold Brew."
+    },
+    {
+      "question": "How long can I keep an opened bottle in the fridge?",
+      "answer": "Keep refrigerated at 2–6°C and finish within 7 days of opening."
+    }
+  ],
+  "reviewsSummary": {
+    "averageRating": 4.9,
+    "totalReviews": 98
+  },
+  "reviews": [
+    {
+      "id": "rev-h1",
+      "author": "Priya V.",
+      "city": "Hyderabad",
+      "rating": 5,
+      "date": "2026-11-22",
+      "title": "Smells like a specialty café",
+      "comment": "Love that it has genuine roasted hazelnut aroma without any sugary syrup taste. Amazing with cold oat milk."
+    },
+    {
+      "id": "rev-h2",
+      "author": "Kabir D.",
+      "city": "Delhi",
+      "rating": 5,
+      "date": "2026-12-01",
+      "title": "My daily 4 PM pick-me-up",
+      "comment": "Smooth, refreshing, and zero crash. Ordered my third 6-pack this month."
+    },
+    {
+      "id": "rev-h3",
+      "author": "Meera R.",
+      "city": "Chennai",
+      "rating": 5,
+      "date": "2026-12-08",
+      "title": "Best unsweetened flavoured coffee",
+      "comment": "Finally a flavoured cold brew that isn't loaded with sugar. Crisp and well balanced."
+    }
+  ]
+}

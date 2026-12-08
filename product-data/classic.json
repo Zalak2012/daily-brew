@@ -1,0 +1,97 @@
+{
+  "id": "classic",
+  "slug": "classic",
+  "shortName": "Classic",
+  "variantLabel": "CLASSIC",
+  "name": "Daily Brew Classic Cold Brew",
+  "image": "/images/classic-cold-brew.jpg",
+  "imageAlt": "Overhead view of Daily Brew Classic Cold Brew over ice with roasted coffee beans",
+  "imagePosition": "center 52%",
+  "packSize": "200 ml × 6 pack",
+  "tagline": "Slow-steeped 16-hour single-origin Arabica cold brew. Smooth, chocolatey, and zero added sugar.",
+  "badge": "Bestseller",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "caffeinePerBottle": "150 mg per 200 ml",
+  "roastProfile": "Medium-Dark Roast • Chikmagalur Arabica",
+  "accentColor": "#5c3317",
+  "bottleLabelColor": "#2c1810",
+  "benefits": [
+    {
+      "title": "60% Lower Acidity",
+      "description": "Steeped cold for 16 hours instead of hot-brewed, delivering a naturally sweet, smooth cup that is gentle on your stomach."
+    },
+    {
+      "title": "Clean Natural Energy",
+      "description": "Each 200 ml bottle packs ~150 mg of natural caffeine from 100% Arabica beans with zero added sugar or preservatives."
+    },
+    {
+      "title": "Ready in Seconds",
+      "description": "Pre-brewed to café strength and flash-chilled—just shake, pour over ice, and enjoy anywhere."
+    }
+  ],
+  "ingredients": [
+    "Double-filtered RO water",
+    "100% roasted single-origin Arabica coffee beans"
+  ],
+  "dietaryTags": ["Zero Added Sugar", "100% Vegan", "Dairy-Free", "No Preservatives"],
+  "servingInstructions": [
+    "Keep bottles refrigerated between 2–6°C before opening.",
+    "Shake gently before twisting open the cap.",
+    "Pour 200 ml straight over ice for a crisp black cold brew—no dilution required.",
+    "Optional: top with 60–80 ml chilled dairy or oat milk for an instant iced latte."
+  ],
+  "storageNote": "Keep refrigerated at 2–6°C. Once opened, finish within 7 days.",
+  "faqs": [
+    {
+      "question": "How should I store Daily Brew Classic Cold Brew?",
+      "answer": "Keep bottles refrigerated at 2–6°C. Once opened, finish within 7 days. Unopened refrigerated bottles stay fresh until the best-before date on the cap."
+    },
+    {
+      "question": "How much caffeine is in each bottle?",
+      "answer": "One 200 ml bottle of Daily Brew Classic Cold Brew contains about 150 mg of caffeine (compared to roughly 60 mg in a cup of instant coffee)."
+    },
+    {
+      "question": "Do I need to dilute it with water before drinking?",
+      "answer": "No dilution is needed. Our 200 ml bottles are ready to drink straight from the fridge, over ice, or paired with milk."
+    },
+    {
+      "question": "Does it contain any sugar or preservatives?",
+      "answer": "No. Classic Cold Brew is made strictly from double-filtered RO water and 100% Arabica coffee—zero added sugar, zero dairy, and no artificial preservatives."
+    }
+  ],
+  "reviewsSummary": {
+    "averageRating": 4.8,
+    "totalReviews": 142
+  },
+  "reviews": [
+    {
+      "id": "rev-c1",
+      "author": "Aarav M.",
+      "city": "Bengaluru",
+      "rating": 5,
+      "date": "2026-11-18",
+      "title": "Zero bitterness, super convenient",
+      "comment": "I used to brew overnight at home, but these 200 ml bottles taste even cleaner and save me every busy weekday morning."
+    },
+    {
+      "id": "rev-c2",
+      "author": "Neha K.",
+      "city": "Mumbai",
+      "rating": 5,
+      "date": "2026-11-29",
+      "title": "Gentle on the stomach",
+      "comment": "Regular hot black coffee gives me acidity, whereas Daily Brew Classic is super smooth over ice with a splash of oat milk."
+    },
+    {
+      "id": "rev-c3",
+      "author": "Rohan S.",
+      "city": "Pune",
+      "rating": 4,
+      "date": "2026-12-04",
+      "title": "Great pre-workout kick",
+      "comment": "150 mg caffeine per bottle is the sweet spot. Chilled delivery arrived well packed."
+    }
+  ]
+}
