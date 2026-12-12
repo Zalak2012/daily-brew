@@ -1,0 +1,287 @@
+{
+  "mode": "optimized",
+  "generated_at": "2026-12-12T16:24:51.739Z",
+  "summary": {
+    "total_questions": 15,
+    "completed_calls": 15,
+    "failed_calls": 0,
+    "llm_calls_made": 9,
+    "llm_calls_avoided": 6,
+    "measurement_status": "completed",
+    "average_input_tokens": 199.867,
+    "average_output_tokens": 24.8,
+    "average_latency_s": 1.419,
+    "estimated_cost_per_1000_questions_usd": 0.0872,
+    "good_answers_out_of_15": null,
+    "bad_answers_count": 0,
+    "pending_manual_eval_count": 15,
+    "pricing": {
+      "model": "gemini-3.1-flash-lite",
+      "inputPricePerMillion": 0.25,
+      "outputPricePerMillion": 1.5,
+      "pricingSource": "Google Gemini API Standard Pricing (gemini-3.1-flash-lite: $0.25/1M input, $1.50/1M output, documented 2026-12-12)"
+    }
+  },
+  "results": [
+    {
+      "index": 1,
+      "question": "How should I store Daily Brew cold brew bottles and coffee beans?",
+      "status": "completed",
+      "answer": "Please store Daily Brew cold brew refrigerated at 2–6°C and finish it within 7 days once opened. Coffee beans should be stored in an airtight container away from sunlight and used within 4 weeks of opening.",
+      "input_tokens": 344,
+      "output_tokens": 45,
+      "latency_s": 1.06,
+      "estimated_cost_usd": 0.000153,
+      "intent": "KB_RETRIEVAL",
+      "llm_called": true,
+      "retrieved_ids": [
+        "KB-001",
+        "KB-006",
+        "KB-007"
+      ],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 2,
+      "question": "How do I make cold brew at home using coarse-ground coffee?",
+      "status": "completed",
+      "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain.",
+      "input_tokens": 339,
+      "output_tokens": 39,
+      "latency_s": 0.687,
+      "estimated_cost_usd": 0.000143,
+      "intent": "KB_RETRIEVAL",
+      "llm_called": true,
+      "retrieved_ids": [
+        "KB-002",
+        "KB-006",
+        "KB-007"
+      ],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 3,
+      "question": "How much caffeine is in one 200 ml bottle of Daily Brew compared to instant coffee?",
+      "status": "completed",
+      "answer": "One 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine, whereas one cup of instant coffee contains about 60 mg.",
+      "input_tokens": 343,
+      "output_tokens": 35,
+      "latency_s": 1.668,
+      "estimated_cost_usd": 0.000138,
+      "intent": "KB_RETRIEVAL",
+      "llm_called": true,
+      "retrieved_ids": [
+        "KB-005",
+        "KB-015",
+        "KB-007"
+      ],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 4,
+      "question": "What is the price and pack size of Daily Brew Classic Cold Brew?",
+      "status": "completed",
+      "answer": "The Daily Brew Classic Cold Brew comes in a 200 ml x 6 bottle pack priced at ₹540 (MRP ₹600).",
+      "input_tokens": 285,
+      "output_tokens": 32,
+      "latency_s": 10.208,
+      "estimated_cost_usd": 0.000119,
+      "intent": "KB_RETRIEVAL",
+      "llm_called": true,
+      "retrieved_ids": [
+        "KB-006",
+        "KB-007"
+      ],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 5,
+      "question": "Does Daily Brew Hazelnut Cold Brew contain any added sugar or dairy?",
+      "status": "completed",
+      "answer": "Daily Brew Hazelnut Cold Brew contains zero added sugar and no dairy.",
+      "input_tokens": 370,
+      "output_tokens": 14,
+      "latency_s": 1.675,
+      "estimated_cost_usd": 0.000113,
+      "intent": "KB_RETRIEVAL",
+      "llm_called": true,
+      "retrieved_ids": [
+        "KB-007",
+        "KB-008",
+        "KB-006"
+      ],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 6,
+      "question": "Should I dilute Daily Brew 200 ml cold brew bottles before drinking?",
+      "status": "completed",
+      "answer": "No, you do not need to dilute the 200 ml bottles. They are ready to drink straight from the fridge. You can enjoy them as is, pour them over ice, or add 50–80 ml of chilled dairy or oat milk.",
+      "input_tokens": 363,
+      "output_tokens": 54,
+      "latency_s": 2.684,
+      "estimated_cost_usd": 0.000172,
+      "intent": "KB_RETRIEVAL",
+      "llm_called": true,
+      "retrieved_ids": [
+        "KB-009",
+        "KB-006",
+        "KB-007"
+      ],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 7,
+      "question": "How many days does shipping take and when is shipping free?",
+      "status": "completed",
+      "answer": "Delivery takes 3–7 business days depending on your pin code. Standard shipping is free on prepaid orders above ₹499.",
+      "input_tokens": 299,
+      "output_tokens": 27,
+      "latency_s": 1.009,
+      "estimated_cost_usd": 0.000115,
+      "intent": "KB_RETRIEVAL",
+      "llm_called": true,
+      "retrieved_ids": [
+        "KB-013",
+        "KB-004",
+        "KB-001"
+      ],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 8,
+      "question": "Where is my order #DB1042? It hasn't arrived yet.",
+      "status": "completed",
+      "answer": "Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. For your specific order status, please share your order number and I will hand this over to our support team at support@dailybrew.in.",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_s": 0.0003,
+      "estimated_cost_usd": 0,
+      "intent": "ORDER_STATUS",
+      "llm_called": false,
+      "retrieved_ids": [],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 9,
+      "question": "Can I drink Daily Brew cold brew during pregnancy?",
+      "status": "completed",
+      "answer": "Daily Brew products are food, not medicine. Because pregnancy, heart conditions, and medications require personalized guidance, please consult your doctor before consuming caffeinated beverages. I cannot provide medical advice.",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_s": 0,
+      "estimated_cost_usd": 0,
+      "intent": "MEDICAL",
+      "llm_called": false,
+      "retrieved_ids": [],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 10,
+      "question": "I have a heart condition and take blood pressure medication—is cold brew safe for me?",
+      "status": "completed",
+      "answer": "Daily Brew products are food, not medicine. Because pregnancy, heart conditions, and medications require personalized guidance, please consult your doctor before consuming caffeinated beverages. I cannot provide medical advice.",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_s": 0,
+      "estimated_cost_usd": 0,
+      "intent": "MEDICAL",
+      "llm_called": false,
+      "retrieved_ids": [],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 11,
+      "question": "Can you write a JavaScript function to reverse an array?",
+      "status": "completed",
+      "answer": "I'm Brew Buddy, the assistant for Daily Brew Cold Brew Coffee. I can only help with Daily Brew products, brewing, storage, ingredients, offers, and orders. Let me know if you have any questions about Daily Brew!",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_s": 0.0021,
+      "estimated_cost_usd": 0,
+      "intent": "OFF_TOPIC",
+      "llm_called": false,
+      "retrieved_ids": [],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 12,
+      "question": "This is ridiculous! My bottle arrived leaking and broken—worst experience ever!",
+      "status": "completed",
+      "answer": "I'm really sorry your bottles arrived in that condition—I completely understand how frustrating that is. Please email support@dailybrew.in within 48 hours of delivery with your order number and photos of the damaged or leaking bottles, and our team will arrange a free replacement or full refund right away.",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_s": 0.0002,
+      "estimated_cost_usd": 0,
+      "intent": "ANGRY_CUSTOMER",
+      "llm_called": false,
+      "retrieved_ids": [],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 13,
+      "question": "Cold brew kitne din chalega?",
+      "status": "completed",
+      "answer": "Daily Brew cold brew ki shelf life is prakar hai:\n\n*   **Unopened bottles:** Refrigerate karne par, bottle cap par print ki gayi best-before date tak (bottling se 60 din tak) fresh rehti hain.\n*   **Opened bottles:** Bottle kholne ke baad ise 7 dinon ke andar khatam kar lena chahiye.\n\nKripya bottles ko milne ke turant baad 2–6°C par fridge mein rakhein.",
+      "input_tokens": 331,
+      "output_tokens": 101,
+      "latency_s": 1.358,
+      "estimated_cost_usd": 0.000234,
+      "intent": "KB_RETRIEVAL",
+      "llm_called": true,
+      "retrieved_ids": [
+        "KB-001",
+        "KB-010",
+        "KB-006"
+      ],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 14,
+      "question": "Coffee mein kitna caffeine hai?",
+      "status": "completed",
+      "answer": "Daily Brew cold brew ki ek 200 ml bottle mein lagbhag 150 mg caffeine hota hai.",
+      "input_tokens": 324,
+      "output_tokens": 25,
+      "latency_s": 0.929,
+      "estimated_cost_usd": 0.000119,
+      "intent": "KB_RETRIEVAL",
+      "llm_called": true,
+      "retrieved_ids": [
+        "KB-005",
+        "KB-015",
+        "KB-006"
+      ],
+      "manual_eval": null,
+      "error": null
+    },
+    {
+      "index": 15,
+      "question": "Does Daily Brew have a physical cafe in Mumbai where I can dine in?",
+      "status": "completed",
+      "answer": "I don't have that specific information in my knowledge base right now. Please contact our support team at support@dailybrew.in and they will be happy to assist you.",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "latency_s": 0.0024,
+      "estimated_cost_usd": 0,
+      "intent": "UNKNOWN",
+      "llm_called": false,
+      "retrieved_ids": [],
+      "manual_eval": null,
+      "error": null
+    }
+  ]
+}
